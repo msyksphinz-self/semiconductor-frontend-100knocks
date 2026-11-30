@@ -143,6 +143,15 @@
       "scheduled": "2026-12-10T04:00",
       "updated": "2026-11-26T16:03:51",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/11/26/160351"
+    },
+    "file:blog/day44-uart-tx.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035346569671",
+      "file": "blog/day44-uart-tx.md",
+      "id": "14729835035346569671",
+      "scheduled": "2026-12-11T04:00",
+      "updated": "2026-12-01T00:15:10",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/01/001510"
     }
   },
   "images": {
@@ -155,6 +164,11 @@
       "file": "blog/figures/day42-handshake-wave.png",
       "syntax": "f:id:msyksphinz:20261125132854p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261125/20261125132854.png"
+    },
+    "b97e4252f25b061b56f64a5b0a91404e4c480ad65015f67171853b9d4927a48b": {
+      "file": "blog/figures/day44-uart-tx-wave.png",
+      "syntax": "f:id:msyksphinz:20261201001502p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261201/20261201001502.png"
     }
   }
 }
