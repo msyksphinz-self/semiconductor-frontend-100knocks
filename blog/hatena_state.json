@@ -152,9 +152,23 @@
       "scheduled": "2026-12-11T04:00",
       "updated": "2026-12-01T00:15:10",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/01/001510"
+    },
+    "file:blog/day45-uart-rx.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035347116775",
+      "file": "blog/day45-uart-rx.md",
+      "id": "14729835035347116775",
+      "scheduled": "2026-12-12T04:00",
+      "updated": "2026-12-01T23:08:21",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/01/230821"
     }
   },
   "images": {
+    "765c97b1d2dbcc5fed78f5d962dfa378bbbebecd8123c4598bb6c4f6acbcd756": {
+      "file": "blog/figures/day45-uart-rx-wave.png",
+      "syntax": "f:id:msyksphinz:20261201230814p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261201/20261201230814.png"
+    },
     "7d15adfdc9b9d38bb37e0af654c7f2676affb7dc1ab81b3ac8c64cfcf58d2480": {
       "file": "blog/figures/day43-async-fifo-wave.png",
       "syntax": "f:id:msyksphinz:20261126160344p:image",
