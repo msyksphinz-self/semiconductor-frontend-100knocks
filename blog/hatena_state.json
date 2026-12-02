@@ -161,6 +161,15 @@
       "scheduled": "2026-12-16T04:00",
       "updated": "2026-12-01T23:20:17",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/01/232016_2"
+    },
+    "file:blog/day46-spi-master.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035347380252",
+      "file": "blog/day46-spi-master.md",
+      "id": "14729835035347380252",
+      "scheduled": "2026-12-17T04:00",
+      "updated": "2026-12-02T15:28:10",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/02/152809"
     }
   },
   "images": {
@@ -179,10 +188,20 @@
       "syntax": "f:id:msyksphinz:20261125132854p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261125/20261125132854.png"
     },
+    "b5c1d787741ec945beaa7ca7aa94c8a50b77d5e605ed7955d8d606a22a229f90": {
+      "file": "blog/figures/day46-spi-timing.png",
+      "syntax": "f:id:msyksphinz:20261202152754p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261202/20261202152754.png"
+    },
     "b97e4252f25b061b56f64a5b0a91404e4c480ad65015f67171853b9d4927a48b": {
       "file": "blog/figures/day44-uart-tx-wave.png",
       "syntax": "f:id:msyksphinz:20261201001502p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261201/20261201001502.png"
+    },
+    "e8e66da5a00deb7707a36d79c537a28335313de1ec94eefb9f8da043221dd597": {
+      "file": "blog/figures/day46-spi-master-wave.png",
+      "syntax": "f:id:msyksphinz:20261202152803p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261202/20261202152803.png"
     }
   }
 }
