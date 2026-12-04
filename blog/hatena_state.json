@@ -179,13 +179,32 @@
       "scheduled": "2026-12-19T04:00",
       "updated": "2026-12-04T00:45:36",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/04/004535"
+    },
+    "file:blog/day48-barrel-shifter.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035348603673",
+      "file": "blog/day48-barrel-shifter.md",
+      "id": "14729835035348603673",
+      "scheduled": "2026-12-20T04:00",
+      "updated": "2026-12-04T22:50:12",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/04/225012"
     }
   },
   "images": {
+    "404484aaa046cfb54db4ec9256d5f704b87e821099db7b581eca54e181e45378": {
+      "file": "blog/figures/day48-barrel-shifter-bits.png",
+      "syntax": "f:id:msyksphinz:20261204225004p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261204/20261204225004.png"
+    },
     "4eef66e39be51287e5be2dad5b7e3d5a8a1ebdaeb581a403ef2a2294df3f13dd": {
       "file": "blog/figures/day47-width-converter-wave.png",
       "syntax": "f:id:msyksphinz:20261204004528p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261204/20261204004528.png"
+    },
+    "7119e69b67e7c875b576a39a162af741d25584312cea00bc6e44e7c348d60192": {
+      "file": "blog/figures/day48-barrel-shifter-structure.png",
+      "syntax": "f:id:msyksphinz:20261204224958p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261204/20261204224958.png"
     },
     "765c97b1d2dbcc5fed78f5d962dfa378bbbebecd8123c4598bb6c4f6acbcd756": {
       "file": "blog/figures/day45-uart-rx-wave.png",
