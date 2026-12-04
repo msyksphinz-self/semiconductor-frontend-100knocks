@@ -15,11 +15,11 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 
 ## 現在の進捗
 
-- Closed / Completed: 43問
+- Closed / Completed: 45問
 - Closed / Duplicate (`Replace`): 4問
 - Open / Review: 0問
-- Open / Todo: 13問
-- Open Issue合計: 13問
+- Open / Todo: 11問
+- Open Issue合計: 11問
 
 未消化問題は [Open Issues](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues?q=is%3Aissue%20state%3Aopen) だけ見れば確認できます。
 
@@ -74,7 +74,7 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 | 45 | [#45](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/45) | UART Receiver (8N1, 16x Oversampling) | Blogged | [blog](blog/day45-uart-rx.md) |
 | 46 | [#46](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/46) | SPI Master (mode 0 / mode 3) | Blogged | [blog](blog/day46-spi-master.md) |
 | 47 | [#47](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/47) | Ready/Valid Width Converter (32→8, 8→32) | Blogged | [blog](blog/day47-width-converter.md) |
-| 48 | [#48](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/48) | Barrel Shifter | Todo | canonical |
+| 48 | [#48](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/48) | Barrel Shifter | Blogged | [blog](blog/day48-barrel-shifter.md) |
 | 49 | [#49](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/49) | Saturating Adder / Subtractor | Todo | canonical |
 | 50 | [#50](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/50) | Sequential Multiplier (shift-add) | Todo | canonical |
 | 51 | [#51](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/51) | Sequential Divider (restoring, RISC-V rules) | Todo | canonical |
