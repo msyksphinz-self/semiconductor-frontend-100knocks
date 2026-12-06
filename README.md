@@ -75,7 +75,7 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 | 46 | [#46](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/46) | SPI Master (mode 0 / mode 3) | Blogged | [blog](blog/day46-spi-master.md) |
 | 47 | [#47](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/47) | Ready/Valid Width Converter (32→8, 8→32) | Blogged | [blog](blog/day47-width-converter.md) |
 | 48 | [#48](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/48) | Barrel Shifter | Blogged | [blog](blog/day48-barrel-shifter.md) |
-| 49 | [#49](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/49) | Saturating Adder / Subtractor | Todo | canonical |
+| 49 | [#49](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/49) | Saturating Adder / Subtractor | Blogged | [blog](blog/day49-saturating-addsub.md) |
 | 50 | [#50](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/50) | Sequential Multiplier (shift-add) | Todo | canonical |
 | 51 | [#51](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/51) | Sequential Divider (restoring, RISC-V rules) | Todo | canonical |
 | 52 | [#52](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/52) | CRC-32 (8-bit parallel) | Todo | canonical |
