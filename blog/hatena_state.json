@@ -188,9 +188,23 @@
       "scheduled": "2026-12-20T04:00",
       "updated": "2026-12-04T22:50:12",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/04/225012"
+    },
+    "file:blog/day49-saturating-addsub.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035349947889",
+      "file": "blog/day49-saturating-addsub.md",
+      "id": "14729835035349947889",
+      "scheduled": "2026-12-22T04:00",
+      "updated": "2026-12-06T23:31:09",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/06/233109"
     }
   },
   "images": {
+    "0b6ee6ede7176fbce6a5891183b808eee58c3112586d4139f17213c73285cb18": {
+      "file": "blog/figures/day49-saturating-map.png",
+      "syntax": "f:id:msyksphinz:20261206233102p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261206/20261206233102.png"
+    },
     "404484aaa046cfb54db4ec9256d5f704b87e821099db7b581eca54e181e45378": {
       "file": "blog/figures/day48-barrel-shifter-bits.png",
       "syntax": "f:id:msyksphinz:20261204225004p:image",
