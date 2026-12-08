@@ -197,6 +197,15 @@
       "scheduled": "2026-12-22T04:00",
       "updated": "2026-12-06T23:31:09",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/06/233109"
+    },
+    "file:blog/day50-seq-multiplier.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035352107135",
+      "file": "blog/day50-seq-multiplier.md",
+      "id": "14729835035352107135",
+      "scheduled": "2026-12-28T04:00",
+      "updated": "2026-12-08T23:01:56",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/08/230156"
     }
   },
   "images": {
@@ -210,10 +219,20 @@
       "syntax": "f:id:msyksphinz:20261204225004p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261204/20261204225004.png"
     },
+    "4b5b8be58ce8ef3d99c266727179f2c0bf860bc69ef778233d23e2052f8b851b": {
+      "file": "blog/figures/day50-seq-multiplier-wave.png",
+      "syntax": "f:id:msyksphinz:20261208230150p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261208/20261208230150.png"
+    },
     "4eef66e39be51287e5be2dad5b7e3d5a8a1ebdaeb581a403ef2a2294df3f13dd": {
       "file": "blog/figures/day47-width-converter-wave.png",
       "syntax": "f:id:msyksphinz:20261204004528p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261204/20261204004528.png"
+    },
+    "5ad2ed9a55c1c4e6cd110756ff1da55795eb585a323323f53b6551274cdde31a": {
+      "file": "blog/figures/day50-seq-multiplier-datapath.png",
+      "syntax": "f:id:msyksphinz:20261208230145p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261208/20261208230145.png"
     },
     "7119e69b67e7c875b576a39a162af741d25584312cea00bc6e44e7c348d60192": {
       "file": "blog/figures/day48-barrel-shifter-structure.png",
