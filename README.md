@@ -15,11 +15,11 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 
 ## 現在の進捗
 
-- Closed / Completed: 46問
+- Closed / Completed: 47問
 - Closed / Duplicate (`Replace`): 4問
 - Open / Review: 0問
-- Open / Todo: 10問
-- Open Issue合計: 10問
+- Open / Todo: 9問
+- Open Issue合計: 9問
 
 未消化問題は [Open Issues](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues?q=is%3Aissue%20state%3Aopen) だけ見れば確認できます。
 
@@ -77,7 +77,7 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 | 48 | [#48](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/48) | Barrel Shifter | Blogged | [blog](blog/day48-barrel-shifter.md) |
 | 49 | [#49](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/49) | Saturating Adder / Subtractor | Blogged | [blog](blog/day49-saturating-addsub.md) |
 | 50 | [#50](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/50) | Sequential Multiplier (shift-add) | Blogged | [blog](blog/day50-seq-multiplier.md) |
-| 51 | [#51](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/51) | Sequential Divider (restoring, RISC-V rules) | Todo | canonical |
+| 51 | [#51](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/51) | Sequential Divider (restoring, RISC-V rules) | Blogged | [blog](blog/day51-seq-divider.md) |
 | 52 | [#52](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/52) | CRC-32 (8-bit parallel) | Todo | canonical |
 | 53 | [#53](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/53) | PWM + Prescaler (shadow register) | Todo | canonical |
 | 54 | [#54](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/54) | FIFO on a Synchronous-read SRAM | Todo | canonical |
