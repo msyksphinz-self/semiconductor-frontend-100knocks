@@ -6,6 +6,7 @@
   "root": "..",
   "state": "hatena_state.json",
   "repo_blob_url": "https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/blob/main",
+  "fence_lang": {"systemverilog": "verilog"},
   "posts": {
     "blog/day06-async-input-debounce.md": null,
     "blog/day07-fixed-latency-operation-wrapper.md": null,
