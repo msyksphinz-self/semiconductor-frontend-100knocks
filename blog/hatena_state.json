@@ -1,5 +1,14 @@
 {
   "entries": {
+    "file:blog/day06-async-input-debounce.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035358535949",
+      "file": "blog/day06-async-input-debounce.md",
+      "id": "14729835035358535949",
+      "scheduled": "2027-01-08T04:00",
+      "updated": "2026-12-21T14:29:21",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/21/232921_1"
+    },
     "file:blog/day07-fixed-latency-operation-wrapper.md": {
       "draft": true,
       "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035340110613",
@@ -207,6 +216,15 @@
       "updated": "2026-12-08T23:01:56",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/08/230156"
     },
+    "file:blog/day51-seq-divider.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035358535945",
+      "file": "blog/day51-seq-divider.md",
+      "id": "14729835035358535945",
+      "scheduled": "2027-01-07T04:00",
+      "updated": "2026-12-21T14:29:21",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/21/232921"
+    },
     "file:blog/day52-crc32.md": {
       "draft": true,
       "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035356043142",
@@ -252,6 +270,11 @@
       "file": "blog/figures/day45-uart-rx-wave.png",
       "syntax": "f:id:msyksphinz:20261201230814p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261201/20261201230814.png"
+    },
+    "7c542afae1eddc7503f69a740903f176cbd4d8b2108b10f4e12ee30c56af9670": {
+      "file": "blog/figures/day51-divider-wave.png",
+      "syntax": "f:id:msyksphinz:20261221232913p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261221/20261221232913.png"
     },
     "7d15adfdc9b9d38bb37e0af654c7f2676affb7dc1ab81b3ac8c64cfcf58d2480": {
       "file": "blog/figures/day43-async-fifo-wave.png",
