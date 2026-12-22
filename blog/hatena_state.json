@@ -233,6 +233,15 @@
       "scheduled": "2027-01-07T04:00",
       "updated": "2026-12-21T14:35:49",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/21/233548_1"
+    },
+    "file:blog/day53-pwm-prescaler.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035359039783",
+      "file": "blog/day53-pwm-prescaler.md",
+      "id": "14729835035359039783",
+      "scheduled": "2027-01-09T04:00",
+      "updated": "2026-12-23T00:23:59",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/23/002359"
     }
   },
   "images": {
@@ -300,6 +309,11 @@
       "file": "blog/figures/day46-spi-master-wave.png",
       "syntax": "f:id:msyksphinz:20261202152803p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261202/20261202152803.png"
+    },
+    "f4953e1f0adda0a5b15545f726eb5bd60dcbe3cd29d23a25e86e1898974a5db0": {
+      "file": "blog/figures/day53-pwm-wave.png",
+      "syntax": "f:id:msyksphinz:20261223002352p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261223/20261223002352.png"
     }
   }
 }
