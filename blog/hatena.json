@@ -6,7 +6,9 @@
   "root": "..",
   "state": "hatena_state.json",
   "repo_blob_url": "https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/blob/main",
-  "fence_lang": {"systemverilog": "verilog"},
+  "fence_lang": {
+    "systemverilog": "verilog"
+  },
   "posts": {
     "blog/day06-async-input-debounce.md": null,
     "blog/day07-fixed-latency-operation-wrapper.md": null,
@@ -33,6 +35,7 @@
     "blog/day49-saturating-addsub.md": null,
     "blog/day50-seq-multiplier.md": null,
     "blog/day51-seq-divider.md": null,
-    "blog/day52-crc32.md": null
+    "blog/day52-crc32.md": null,
+    "blog/day53-pwm-prescaler.md": null
   }
 }

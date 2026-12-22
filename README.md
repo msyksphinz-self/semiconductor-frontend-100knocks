@@ -15,11 +15,11 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 
 ## 現在の進捗
 
-- Closed / Completed: 48問
+- Closed / Completed: 49問
 - Closed / Duplicate (`Replace`): 4問
 - Open / Review: 0問
-- Open / Todo: 8問
-- Open Issue合計: 8問
+- Open / Todo: 7問
+- Open Issue合計: 7問
 
 未消化問題は [Open Issues](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues?q=is%3Aissue%20state%3Aopen) だけ見れば確認できます。
 
@@ -79,7 +79,7 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 | 50 | [#50](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/50) | Sequential Multiplier (shift-add) | Blogged | [blog](blog/day50-seq-multiplier.md) |
 | 51 | [#51](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/51) | Sequential Divider (restoring, RISC-V rules) | Blogged | [blog](blog/day51-seq-divider.md) |
 | 52 | [#52](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/52) | CRC-32 (8-bit parallel) | Blogged | [blog](blog/day52-crc32.md) |
-| 53 | [#53](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/53) | PWM + Prescaler (shadow register) | Todo | canonical |
+| 53 | [#53](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/53) | PWM + Prescaler (shadow register) | Blogged | [blog](blog/day53-pwm-prescaler.md) |
 | 54 | [#54](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/54) | FIFO on a Synchronous-read SRAM | Todo | canonical |
 | 55 | [#55](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/55) | SRAM Read-During-Write Bypass | Todo | canonical |
 | 56 | [#56](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/56) | AXI4-Lite Slave Register Block | Todo | canonical |
