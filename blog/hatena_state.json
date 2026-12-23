@@ -251,6 +251,15 @@
       "scheduled": "2027-01-11T04:00",
       "updated": "2026-12-23T12:03:05",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/23/120305"
+    },
+    "file:blog/day55-sram-rdw-bypass.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035359525200",
+      "file": "blog/day55-sram-rdw-bypass.md",
+      "id": "14729835035359525200",
+      "scheduled": "2027-01-13T04:00",
+      "updated": "2026-12-24T01:12:53",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/24/011252"
     }
   },
   "images": {
@@ -308,6 +317,11 @@
       "file": "blog/figures/day42-handshake-wave.png",
       "syntax": "f:id:msyksphinz:20261125132854p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261125/20261125132854.png"
+    },
+    "8fe2221587761b1f8670d4dae95b25698828fac7fce1b971bb4182b627a2fb8f": {
+      "file": "blog/figures/day55-rdw-wave.png",
+      "syntax": "f:id:msyksphinz:20261224011244p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261224/20261224011244.png"
     },
     "b5c1d787741ec945beaa7ca7aa94c8a50b77d5e605ed7955d8d606a22a229f90": {
       "file": "blog/figures/day46-spi-timing.png",
