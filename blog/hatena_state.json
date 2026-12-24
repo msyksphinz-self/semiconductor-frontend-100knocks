@@ -260,6 +260,15 @@
       "scheduled": "2027-01-13T04:00",
       "updated": "2026-12-24T01:12:53",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/24/011252"
+    },
+    "file:blog/day56-axil-regs.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035359963163",
+      "file": "blog/day56-axil-regs.md",
+      "id": "14729835035359963163",
+      "scheduled": "2027-01-14T04:00",
+      "updated": "2026-12-24T22:32:03",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/24/223203"
     }
   },
   "images": {
@@ -272,6 +281,11 @@
       "file": "blog/figures/day54-sram-fifo-wave.png",
       "syntax": "f:id:msyksphinz:20261223120259p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261223/20261223120259.png"
+    },
+    "37ec4d040b8b0b5cec79638874a65d51449ef7a979e384f3ab41f222a94c6c7c": {
+      "file": "blog/figures/day56-axil-irq-wave.png",
+      "syntax": "f:id:msyksphinz:20261224223156p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261224/20261224223156.png"
     },
     "404484aaa046cfb54db4ec9256d5f704b87e821099db7b581eca54e181e45378": {
       "file": "blog/figures/day48-barrel-shifter-bits.png",
