@@ -15,11 +15,11 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 
 ## 現在の進捗
 
-- Closed / Completed: 52問
+- Closed / Completed: 53問
 - Closed / Duplicate (`Replace`): 4問
 - Open / Review: 0問
-- Open / Todo: 4問
-- Open Issue合計: 4問
+- Open / Todo: 3問
+- Open Issue合計: 3問
 
 未消化問題は [Open Issues](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues?q=is%3Aissue%20state%3Aopen) だけ見れば確認できます。
 
@@ -83,7 +83,7 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 | 54 | [#54](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/54) | FIFO on a Synchronous-read SRAM | Blogged | [blog](blog/day54-sram-fifo.md) |
 | 55 | [#55](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/55) | SRAM Read-During-Write Bypass | Blogged | [blog](blog/day55-sram-rdw-bypass.md) |
 | 56 | [#56](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/56) | AXI4-Lite Slave Register Block | Blogged | [blog](blog/day56-axil-regs.md) |
-| 57 | [#57](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/57) | Blocking Direct-mapped Cache (read-only) | Todo | canonical |
+| 57 | [#57](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/57) | Blocking Direct-mapped Cache (read-only) | Done | canonical |
 | 58 | [#58](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/58) | Physical Register Free List | Todo | canonical |
 | 59 | [#59](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/59) | RISC-V CSR Bank + Illegal Access Check | Todo | canonical |
 | 60 | [#60](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/60) | Age Matrix Oldest-first Select | Todo | canonical |
