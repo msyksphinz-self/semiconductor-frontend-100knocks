@@ -287,6 +287,15 @@
       "scheduled": "2027-02-01T04:00",
       "updated": "2026-12-27T22:23:39",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/27/222339"
+    },
+    "file:blog/day59-csr-bank.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035361730028",
+      "file": "blog/day59-csr-bank.md",
+      "id": "14729835035361730028",
+      "scheduled": "2027-02-02T04:00",
+      "updated": "2026-12-28T01:06:57",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/28/010657"
     }
   },
   "images": {
@@ -324,6 +333,11 @@
       "file": "blog/figures/day47-width-converter-wave.png",
       "syntax": "f:id:msyksphinz:20261204004528p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261204/20261204004528.png"
+    },
+    "50dcb73d83500681c78eb54296c9e649db69cfd0588726421ab3cbb422a83b7e": {
+      "file": "blog/figures/day59-csr-wave.png",
+      "syntax": "f:id:msyksphinz:20261228010650p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261228/20261228010650.png"
     },
     "5ad2ed9a55c1c4e6cd110756ff1da55795eb585a323323f53b6551274cdde31a": {
       "file": "blog/figures/day50-seq-multiplier-datapath.png",
