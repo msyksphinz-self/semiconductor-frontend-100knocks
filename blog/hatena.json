@@ -41,6 +41,7 @@
     "blog/day55-sram-rdw-bypass.md": null,
     "blog/day56-axil-regs.md": null,
     "blog/day57-dm-cache.md": null,
-    "blog/day58-free-list.md": null
+    "blog/day58-free-list.md": null,
+    "blog/day59-csr-bank.md": null
   }
 }
