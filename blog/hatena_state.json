@@ -275,9 +275,18 @@
       "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035360349860",
       "file": "blog/day57-dm-cache.md",
       "id": "14729835035360349860",
-      "scheduled": "2027-01-15T04:00",
-      "updated": "2026-12-25T15:38:28",
-      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/25/153828"
+      "scheduled": "2027-01-31T04:00",
+      "updated": "2026-12-27T22:23:33",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/27/222333"
+    },
+    "file:blog/day58-free-list.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035361669241",
+      "file": "blog/day58-free-list.md",
+      "id": "14729835035361669241",
+      "scheduled": "2027-02-01T04:00",
+      "updated": "2026-12-27T22:23:39",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/27/222339"
     }
   },
   "images": {
@@ -290,6 +299,11 @@
       "file": "blog/figures/day54-sram-fifo-wave.png",
       "syntax": "f:id:msyksphinz:20261223120259p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261223/20261223120259.png"
+    },
+    "2d280615b0e30b70919463a406434c5f7f504f7023b8a9b473482ecb3cf2d78f": {
+      "file": "blog/figures/day58-free-list-wave.png",
+      "syntax": "f:id:msyksphinz:20261227222333p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261227/20261227222333.png"
     },
     "37ec4d040b8b0b5cec79638874a65d51449ef7a979e384f3ab41f222a94c6c7c": {
       "file": "blog/figures/day56-axil-irq-wave.png",
