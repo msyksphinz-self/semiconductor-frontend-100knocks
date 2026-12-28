@@ -18,8 +18,8 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 - Closed / Completed: 56問
 - Closed / Duplicate (`Replace`): 4問
 - Open / Review: 0問
-- Open / Todo: 0問
-- Open Issue合計: 0問
+- Open / Todo: 20問
+- Open Issue合計: 20問
 
 未消化問題は [Open Issues](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues?q=is%3Aissue%20state%3Aopen) だけ見れば確認できます。
 
@@ -87,6 +87,26 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 | 58 | [#58](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/58) | Physical Register Free List | Blogged | [blog](blog/day58-free-list.md) |
 | 59 | [#59](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/59) | RISC-V CSR Bank + Illegal Access Check | Blogged | [blog](blog/day59-csr-bank.md) |
 | 60 | [#60](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/60) | Age Matrix Oldest-first Select | Blogged | [blog](blog/day60-age-matrix.md) |
+| 61 | [#61](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/61) | I2C Master（single-byte） | Todo | canonical |
+| 62 | [#62](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/62) | AXI4 Write Slave（INCR burst） | Todo | canonical |
+| 63 | [#63](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/63) | Packet FIFO（drop付き） | Todo | canonical |
+| 64 | [#64](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/64) | Glitch-free Clock Mux | Todo | canonical |
+| 65 | [#65](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/65) | Clock Gating（ICG + idle detection） | Todo | canonical |
+| 66 | [#66](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/66) | Power-down Handshake Controller | Todo | canonical |
+| 67 | [#67](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/67) | Kogge-Stone Adder | Todo | canonical |
+| 68 | [#68](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/68) | Radix-4 Booth Multiplier（sequential） | Todo | canonical |
+| 69 | [#69](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/69) | Fixed-point Rounding + Saturation | Todo | canonical |
+| 70 | [#70](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/70) | Single-precision FP Adder | Todo | canonical |
+| 71 | [#71](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/71) | Transposed FIR Filter | Todo | canonical |
+| 72 | [#72](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/72) | Histogram（同期RAMのread-modify-write） | Todo | canonical |
+| 73 | [#73](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/73) | Fully Associative TLB（Sv39） | Todo | canonical |
+| 74 | [#74](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/74) | 2-way Write-back Cache | Todo | canonical |
+| 75 | [#75](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/75) | Store Buffer（commit / flush / drain） | Todo | canonical |
+| 76 | [#76](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/76) | 5-stage Hazard Control Unit | Todo | canonical |
+| 77 | [#77](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/77) | Rename Map Table（checkpoint付き） | Todo | canonical |
+| 78 | [#78](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/78) | Reorder Buffer（例外とflush） | Todo | canonical |
+| 79 | [#79](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/79) | Gshare Branch Predictor（履歴の修復付き） | Todo | canonical |
+| 80 | [#80](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/80) | Return Address Stack（投機的な更新と復元） | Todo | canonical |
 
 ## Statusの意味
 
