@@ -296,6 +296,15 @@
       "scheduled": "2027-02-02T04:00",
       "updated": "2026-12-28T01:06:57",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/28/010657"
+    },
+    "file:blog/day60-age-matrix.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035361880056",
+      "file": "blog/day60-age-matrix.md",
+      "id": "14729835035361880056",
+      "scheduled": "2027-02-03T04:00",
+      "updated": "2026-12-28T10:34:15",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/28/103414"
     }
   },
   "images": {
@@ -368,6 +377,11 @@
       "file": "blog/figures/day42-handshake-wave.png",
       "syntax": "f:id:msyksphinz:20261125132854p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261125/20261125132854.png"
+    },
+    "8d417eece559ffe84109fb7d827badcd969e5c50bb22b801231228189c06a15c": {
+      "file": "blog/figures/day60-age-matrix.png",
+      "syntax": "f:id:msyksphinz:20261228103406p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261228/20261228103406.png"
     },
     "8fe2221587761b1f8670d4dae95b25698828fac7fce1b971bb4182b627a2fb8f": {
       "file": "blog/figures/day55-rdw-wave.png",
