@@ -86,7 +86,7 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 | 57 | [#57](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/57) | Blocking Direct-mapped Cache (read-only) | Blogged | [blog](blog/day57-dm-cache.md) |
 | 58 | [#58](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/58) | Physical Register Free List | Blogged | [blog](blog/day58-free-list.md) |
 | 59 | [#59](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/59) | RISC-V CSR Bank + Illegal Access Check | Blogged | [blog](blog/day59-csr-bank.md) |
-| 60 | [#60](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/60) | Age Matrix Oldest-first Select | Done | canonical |
+| 60 | [#60](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/60) | Age Matrix Oldest-first Select | Blogged | [blog](blog/day60-age-matrix.md) |
 
 ## Statusの意味
 
