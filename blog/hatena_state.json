@@ -305,6 +305,15 @@
       "scheduled": "2027-02-03T04:00",
       "updated": "2026-12-28T10:34:15",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/28/103414"
+    },
+    "file:blog/day61-i2c-master.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035363173206",
+      "file": "blog/day61-i2c-master.md",
+      "id": "14729835035363173206",
+      "scheduled": "2027-02-06T04:00",
+      "updated": "2026-12-30T15:46:22",
+      "url": "https://msyksphinz.hatenablog.com/entry/2026/12/30/154622"
     }
   },
   "images": {
@@ -402,6 +411,11 @@
       "file": "blog/figures/day44-uart-tx-wave.png",
       "syntax": "f:id:msyksphinz:20261201001502p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261201/20261201001502.png"
+    },
+    "c9aeffab917d6a889827340dbd602284e251cd341934915bc0b9919d136fab70": {
+      "file": "blog/figures/day61-i2c-wave.png",
+      "syntax": "f:id:msyksphinz:20261230154614p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261230/20261230154614.png"
     },
     "e8e66da5a00deb7707a36d79c537a28335313de1ec94eefb9f8da043221dd597": {
       "file": "blog/figures/day46-spi-master-wave.png",
