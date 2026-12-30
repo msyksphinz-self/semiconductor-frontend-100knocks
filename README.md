@@ -15,11 +15,11 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 
 ## 現在の進捗
 
-- Closed / Completed: 56問
+- Closed / Completed: 57問
 - Closed / Duplicate (`Replace`): 4問
 - Open / Review: 0問
-- Open / Todo: 20問
-- Open Issue合計: 20問
+- Open / Todo: 19問
+- Open Issue合計: 19問
 
 未消化問題は [Open Issues](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues?q=is%3Aissue%20state%3Aopen) だけ見れば確認できます。
 
@@ -87,7 +87,7 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 | 58 | [#58](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/58) | Physical Register Free List | Blogged | [blog](blog/day58-free-list.md) |
 | 59 | [#59](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/59) | RISC-V CSR Bank + Illegal Access Check | Blogged | [blog](blog/day59-csr-bank.md) |
 | 60 | [#60](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/60) | Age Matrix Oldest-first Select | Blogged | [blog](blog/day60-age-matrix.md) |
-| 61 | [#61](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/61) | I2C Master（single-byte） | Todo | canonical |
+| 61 | [#61](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/61) | I2C Master（single-byte） | Done | canonical |
 | 62 | [#62](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/62) | AXI4 Write Slave（INCR burst） | Todo | canonical |
 | 63 | [#63](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/63) | Packet FIFO（drop付き） | Todo | canonical |
 | 64 | [#64](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/64) | Glitch-free Clock Mux | Todo | canonical |
