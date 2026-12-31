@@ -88,7 +88,7 @@ SystemVerilog RTL / マイクロアーキテクチャ設計の100本ノックを
 | 59 | [#59](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/59) | RISC-V CSR Bank + Illegal Access Check | Blogged | [blog](blog/day59-csr-bank.md) |
 | 60 | [#60](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/60) | Age Matrix Oldest-first Select | Blogged | [blog](blog/day60-age-matrix.md) |
 | 61 | [#61](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/61) | I2C Master（single-byte） | Blogged | [blog](blog/day61-i2c-master.md) |
-| 62 | [#62](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/62) | AXI4 Write Slave（INCR burst） | Done | canonical |
+| 62 | [#62](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/62) | AXI4 Write Slave（INCR burst） | Blogged | [blog](blog/day62-axi-write-slave.md) |
 | 63 | [#63](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/63) | Packet FIFO（drop付き） | Todo | canonical |
 | 64 | [#64](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/64) | Glitch-free Clock Mux | Todo | canonical |
 | 65 | [#65](https://github.com/msyksphinz-self/semiconductor-frontend-100knocks/issues/65) | Clock Gating（ICG + idle detection） | Todo | canonical |
