@@ -314,6 +314,15 @@
       "scheduled": "2027-02-06T04:00",
       "updated": "2026-12-30T15:46:22",
       "url": "https://msyksphinz.hatenablog.com/entry/2026/12/30/154622"
+    },
+    "file:blog/day62-axi-write-slave.md": {
+      "draft": true,
+      "edit": "https://blog.hatena.ne.jp/msyksphinz/msyksphinz.hatenablog.com/atom/entry/14729835035364568573",
+      "file": "blog/day62-axi-write-slave.md",
+      "id": "14729835035364568573",
+      "scheduled": "2027-02-10T04:00",
+      "updated": "2027-01-01T15:14:50",
+      "url": "https://msyksphinz.hatenablog.com/entry/2027/01/01/151449"
     }
   },
   "images": {
@@ -401,6 +410,11 @@
       "file": "blog/figures/day57-dm-cache-wave.png",
       "syntax": "f:id:msyksphinz:20261225153821p:image",
       "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20261225/20261225153821.png"
+    },
+    "a7b244554ea0d89eeda5a113065e94d6622eedd824d87b161be4cdd9511d2c02": {
+      "file": "blog/figures/day62-axi-write-wave.png",
+      "syntax": "f:id:msyksphinz:20270101151441p:image",
+      "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/m/msyksphinz/20270101/20270101151441.png"
     },
     "b5c1d787741ec945beaa7ca7aa94c8a50b77d5e605ed7955d8d606a22a229f90": {
       "file": "blog/figures/day46-spi-timing.png",
